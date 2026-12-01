@@ -24,6 +24,9 @@ Prior to joining Mines, I was an Assistant Adjunct Professor in the Department o
 
 Recent News
 ======
+* 12/01/2026: Our paper [End-to-End Learning of Safe Optimal Feedback Control in High Dimensions with Control Barrier Function Layers](https://arxiv.org/abs/2607.20674) has been accepted into AAAI. Thanks to Xingjian Li, Kelvin Kan, Deepanshu Verma, Krishna Kumar, and Stanley Osher for the collaboration.
+* 11/09/2026: Our draft [Implicit DeepReach Without Implicit Differentiation](https://arxiv.org/abs/2611.13291). Thanks to Xingjian Li, Kelvin Kan, Deepanshu Verma, Hayden Schaeffer, and Krishna Kumar for the collaboration.
+* 09/27/2026: Our draft [Higher-Order Mean-Field Control Barrier Functions](https://arxiv.org/abs/2609.33852) is out. Thanks to Levon Nurbekyan for the collaboration.
 * 08/05/2026: Our draft [Truncated Differentiation Through Primal-Dual Solvers for Inverse Potential Mean-Field Games](https://arxiv.org/abs/2608.00217) is out. Thanks to Siting Liu and Yat Tin Chow for their collaboration.
 * 07/27/2026: Our draft [End-to-End Learning of Safe Optimal Feedback Control in High Dimensions with Control Barrier Function Layers](https://arxiv.org/abs/2607.20674) is out. Thanks to Xingjian Li, Kelvin Kan, Deepanshu Verma, Krishna Kumar, and Stanley Osher for the collaboration. 
 * 06/09/2026: Our paper [Mean-Field Control Barrier Functions for Stochastic Multi-Agent Systems](https://arxiv.org/abs/2603.18658) has been accepted by IEEE Control Systems Letters. Thanks to Cinzia Tomaselli, Gian Carlo Maffettone, Levon Nurbekyan, and Mario di Bernardo for the collaboration.
