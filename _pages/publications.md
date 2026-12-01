@@ -9,7 +9,10 @@ You can find a complete list of my publications on my Google Scholar [page](http
 
 <h3 style="font-size: 28px;">Select Publications</h3>
 <ol start="1">
-<li>
+  <li>
+    Li X, Kan K, Verma D, Kumar K, Osher S, Wu Fung S. <a href="https://arxiv.org/abs/2607.20674">End-to-End Learning of Safe Optimal Feedback Control in High Dimensions with Control Barrier Function Layers</a>, AAAI 2027.
+  </li>
+  <li>
     Gelphman E, Verma D, Yang N, Osher S, Wu Fung S. <a href="https://arxiv.org/abs/2602.00921">On the Convergence of Jacobian-Free Backpropagation for Optimal Control Problems with Implicit Hamiltonians</a>,  2026.
   </li>
   <li>
